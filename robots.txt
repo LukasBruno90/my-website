@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /impress.html
-Disallow: /datenschutz.html
 
 Sitemap: https://lukasbrandt.de/sitemap.xml
