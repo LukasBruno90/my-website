@@ -10,6 +10,8 @@ Die statische persönliche Website: `index.html`, Zweisprachigkeit über `i18n.j
 
 **Seit 05.11.2026 eine Startseite mit Links** (Entscheidung Lukas): Foto, Name, Stellenzeile, ein Satz zur Forschung, Zugehörigkeit, darunter fünf Links (Profil an der TU Dortmund, ORCID, ResearchGate, LinkedIn, E-Mail) mit je einer Zeile, wofür. Keine Listen von Publikationen, Vorträgen oder Mitgliedschaften; die führt die IDIF-Seite vollständig. Die frühere ausführliche Seite liegt im Git-Verlauf (zuletzt `8a32c73`). Ob und wann die Seite wieder ausgebaut wird (etwa zur Projekt- und Materialseite), ist offen.
 
+**Google:** Seit 09.11.2026 in der Google Search Console angemeldet (Eigenschaft `https://lukasbrandt.de/`, URL-Präfix, Konto von Lukas). Bestätigt über das Meta-Tag `google-site-verification` im Kopf von `index.html`: nicht entfernen, sonst verliert Lukas den Zugang. Sitemap `sitemap.xml` (bei Änderungen `lastmod` setzen). Vorher war die Seite bei Google nicht aufgenommen.
+
 ## Was hier NICHT geführt wird
 
 | Thema | Führender Ort |
