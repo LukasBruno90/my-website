@@ -27,8 +27,8 @@ const I18N_TRANSLATIONS = {
   "en": {
     "skip": { "to_content": "Skip to content" },
     "hero": {
-      "role": "M.Ed. · Research Associate · Empirical Civic Education",
-      "bio": "I study how cooperative and competitive discussion formats shape political judgement in civic education – video-based and quasi-experimental.",
+      "role": "M.Ed. · Research Assistant · Empirical Civic Education",
+      "bio": "I study how cooperative and competitive discussion formats shape political judgment in civic education – video-based and quasi-experimental.",
       "affiliation": "TU Dortmund University",
       "affiliation2": "Institute for Interdisciplinary Didactics · Didactics of Social Sciences"
     },
@@ -39,7 +39,7 @@ const I18N_TRANSLATIONS = {
       "orcid_sub": "Works and research record",
       "rg_sub": "Publications and academic exchange",
       "li_sub": "Professional background",
-      "mail_title": "Email",
+      "mail_title": "E-mail",
       "mail_href": "mailto:lukas.brandt@tu-dortmund.de"
     },
     "footer": {
